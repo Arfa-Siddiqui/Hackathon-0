@@ -1,0 +1,22 @@
+# Windows artifacts
+nul
+Thumbs.db
+Desktop.ini
+
+# Environment / secrets
+.env
+.env.*
+*.key
+*.pem
+
+# Vault runtime files (created during operation)
+.vault-lock
+
+# Editor
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
